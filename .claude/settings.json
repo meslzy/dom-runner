@@ -1,0 +1,22 @@
+{
+	"$schema": "https://json.schemastore.org/claude-code-settings.json",
+	"enableAllProjectMcpServers": true,
+	"enabledMcpjsonServers": [
+		"MCP_DOCKER"
+	],
+	"permissions": {
+		"allow": [
+			"mcp__ide__getDiagnostics",
+			"WebSearch",
+			"WebFetch",
+			"Bash",
+			"PowerShell"
+		],
+		"deny": [
+			"Bash(git push:*)"
+		],
+		"ask": [
+			"Bash(rm -rf:*)"
+		]
+	}
+}

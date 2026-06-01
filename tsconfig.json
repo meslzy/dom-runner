@@ -1,0 +1,72 @@
+{
+	"extends": "./.wxt/tsconfig.json",
+	"compilerOptions": {
+		// Type Checking
+		"allowUnusedLabels": false,
+		"alwaysStrict": true,
+		"exactOptionalPropertyTypes": false,
+		"noFallthroughCasesInSwitch": true,
+		"noImplicitAny": false,
+		"noImplicitOverride": true,
+		"noImplicitReturns": true,
+		"noImplicitThis": true,
+		"noPropertyAccessFromIndexSignature": false,
+		"noUncheckedIndexedAccess": true,
+		"noUnusedLocals": true,
+		"noUnusedParameters": true,
+		"strict": true,
+		"strictBindCallApply": true,
+		"strictBuiltinIteratorReturn": true,
+		"strictFunctionTypes": true,
+		"strictNullChecks": true,
+		"strictPropertyInitialization": false,
+		"useUnknownInCatchVariables": true,
+		// Modules
+		"allowArbitraryExtensions": true,
+		"allowImportingTsExtensions": true,
+		"allowUmdGlobalAccess": false,
+		"module": "esnext",
+		"moduleResolution": "bundler",
+		"noResolve": false,
+		"noUncheckedSideEffectImports": true,
+		"resolveJsonModule": true,
+		"resolvePackageJsonExports": true,
+		"resolvePackageJsonImports": true,
+		"rewriteRelativeImportExtensions": true,
+		// Emit
+		"noEmit": true,
+		// JavaScript,
+		"allowJs": true,
+		"checkJs": false,
+		"maxNodeModuleJsDepth": 0,
+		// Editor Support
+		"disableSizeLimit": true,
+		// Interop Constraints
+		"allowSyntheticDefaultImports": true,
+		"erasableSyntaxOnly": false,
+		"esModuleInterop": true,
+		"forceConsistentCasingInFileNames": true,
+		"isolatedDeclarations": false,
+		"isolatedModules": false,
+		"preserveSymlinks": false,
+		"verbatimModuleSyntax": true,
+		// Language and Environment
+		"emitDecoratorMetadata": false,
+		"experimentalDecorators": false,
+		"jsx": "react-jsx",
+		"lib": [
+			"esnext",
+			"dom",
+			"dom.iterable"
+		],
+		"target": "esnext",
+		"useDefineForClassFields": true,
+		// Projects
+		"composite": false,
+		"incremental": false,
+		// Output Formatting
+		"pretty": true,
+		// Completeness
+		"skipLibCheck": true
+	}
+}

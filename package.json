@@ -1,0 +1,38 @@
+{
+	"name": "dom-runner",
+	"version": "1.0.0",
+	"description": "Attach JavaScript to DOM element conditions: run it when they're met, clean up when they're not.",
+	"type": "module",
+	"scripts": {
+		"dev": "wxt",
+		"build": "wxt build",
+		"zip": "wxt zip",
+		"postinstall": "wxt prepare",
+		"syncpack:fix": "syncpack fix",
+		"syncpack:format": "syncpack format",
+		"syncpack:update": "syncpack update",
+		"check": "bunx biome check",
+		"fix": "bunx biome check --write --unsafe",
+		"tsc": "tsc"
+	},
+	"dependencies": {
+		"@biomejs/biome": "2.4.16",
+		"@codemirror/lang-css": "6.3.1",
+		"@codemirror/lang-javascript": "6.2.5",
+		"@medv/finder": "4.0.2",
+		"@webext-core/messaging": "3.0.1",
+		"codemirror": "6.0.2",
+		"react": "19.2.6",
+		"react-dom": "19.2.6",
+		"syncpack": "15.3.1"
+	},
+	"devDependencies": {
+		"@types/react": "19.2.15",
+		"@types/react-dom": "19.2.3",
+		"@wxt-dev/auto-icons": "1.1.1",
+		"@wxt-dev/module-react": "1.2.2",
+		"typescript": "6.0.3",
+		"wxt": "0.20.26"
+	},
+	"private": true
+}
